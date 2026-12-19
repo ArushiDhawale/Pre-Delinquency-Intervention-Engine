@@ -122,6 +122,8 @@ After testing multiple algorithms (Logistic Regression, SVM, XGBoost), **Random 
 | **ROC-AUC** | **0.935** | Indicates excellent separation between "Good" and "Bad" users. |
 | **Precision** | **96.7%** | Ensures we don't falsely harass safe customers. |
 
+<img width="1063" height="631" alt="Screenshot 2026-12-19 at 4 10 43 PM" src="https://github.com/user-attachments/assets/2c9c1053-476a-4903-97e2-146314db91ef" />
+
 ---
 
 ## Dashboard Previews
@@ -129,8 +131,13 @@ After testing multiple algorithms (Logistic Regression, SVM, XGBoost), **Random 
 ### 1. Manual Risk Assessment
 *Enter a User ID to see a speedometer gauge of their risk and a text explanation of **why** they are risky.*
 
+<img width="1016" height="587" alt="Screenshot 2026-12-19 at 4 11 51 PM" src="https://github.com/user-attachments/assets/e22df511-cf7b-4b11-9a2e-4fb0b2a4edd1" />
+
+
 ### 2. Live Risk Overview
 *A real-time leaderboard of the users most likely to default in the next 30 days.*
+
+<img width="1029" height="600" alt="Screenshot 2026-12-19 at 4 12 12 PM" src="https://github.com/user-attachments/assets/249c85f5-815e-440b-8cce-fe245b61165d" />
 
 ---
 
