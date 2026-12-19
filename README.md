@@ -55,8 +55,8 @@ Pre-Delinquency-Engine/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/pre-delinquency-engine.git
-cd pre-delinquency-engine
+git clone https://github.com/ArushiDhawale/Pre-Delinquency-Intervention-Engine
+cd Pre-Delinquency-Intervention-Engine
 
 ```
 
